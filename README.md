@@ -25,7 +25,7 @@ significant_features = [
     "OTP Index",
     "Hourly_Airport_Departures",
     "Distance",
-    "Airport_Congestion_Index".
+    "Airport_Congestion_Index",
     "Airline Rating"
 ]
 
