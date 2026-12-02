@@ -1,6 +1,6 @@
 # CSE4820_Final_Project
 
-USE FLIGHT_DATA_ERA5
+USE 4820_FinalProjectCleaned.csv
 
 ALSO NORMALIZE DATA
 
